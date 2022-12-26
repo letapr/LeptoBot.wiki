@@ -1,0 +1,1 @@
+so far this bot does pretty much nothing. let me know if youd like me to change that
